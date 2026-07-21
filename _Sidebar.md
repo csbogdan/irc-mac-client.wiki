@@ -1,0 +1,17 @@
+**[Manual home](Home)**
+
+1. [Getting Started](Getting-Started)
+2. [Connecting & Reconnecting](Connecting-and-Reconnecting)
+3. [The Sidebar](The-Sidebar)
+4. [Channels](Channels)
+5. [Talking](Talking)
+6. [Composer Tricks](Composer-Tricks)
+7. [Private Messages](Private-Messages)
+8. [Notifications & Quiet](Notifications-and-Quiet)
+9. [Blocking People](Blocking-People)
+10. [Private Sessions](Private-Sessions)
+11. [The X Service](The-X-Service)
+12. [ASCII Art](ASCII-Art)
+13. [All Commands](All-Commands)
+14. [Keyboard Shortcuts](Keyboard-Shortcuts)
+15. [Troubleshooting](Troubleshooting)
