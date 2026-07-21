@@ -5,6 +5,7 @@
 - Right-click a person anywhere → **Message**
 - Or type `/msg theirname hello` — opens the chat and sends the first line
 - If someone messages you first, the chat simply appears in your sidebar
+- Nicknames are not case-sensitive — `x` and `X` are the same person, one chat
 
 ## Who is this person?
 
