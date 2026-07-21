@@ -23,3 +23,5 @@
 | **Authenticate with SASL** | logs into your registered account during connect, before anyone sees you |
 | **Connect on launch** | opens this connection automatically when Relay starts |
 | **Reconnect automatically** | if the line drops, Relay redials for you |
+
+> Every other switch — user modes, perform commands, auto-join, art, notifications — is covered field by field in [Settings Explained](Settings-Explained).

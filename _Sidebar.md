@@ -1,7 +1,8 @@
 **[Manual home](Home)**
 
 1. [Getting Started](Getting-Started)
-2. [Connecting & Reconnecting](Connecting-and-Reconnecting)
+2. [Settings Explained](Settings-Explained)
+3. [Connecting & Reconnecting](Connecting-and-Reconnecting)
 3. [The Sidebar](The-Sidebar)
 4. [Channels](Channels)
 5. [Talking](Talking)

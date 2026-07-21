@@ -23,6 +23,12 @@ With `+x` enabled, your address is hidden before you join any channel.
 - **Channel Info, Access List, Ban List** — ask X what it knows
 - **Set Topic, Invite Me, Op Me, Deop Me, Clear Modes**
 
+## X channel settings (toolbar sliders → Channel Settings (X))
+
+For channels you manage, a sheet drives X's per-channel options: **AUTOJOIN** (X rejoins after downtime), **AUTOTOPIC** (reset topic every 30 min), **NOOP** / **STRICTOP** (who may be opped), the floating user limit (**FLOATLIM** and friends), **MASSDEOPPRO** (anti-takeover), plus **DESCRIPTION**, **URL** and **KEYWORDS**. Each control explains itself in the sheet.
+
+Your personal X options are there too: **INVISIBLE** (hide your X status), **NOADDUSER** (nobody can add you to channel lists), **LANG** (X's reply language).
+
 ## When a channel won't let you in
 
 Relay recognises the four refusals and offers the fix in a dialog:

@@ -11,7 +11,8 @@ Relay is a chat app for IRC — the internet's original group chat, running sinc
 ## Contents
 
 1. [Getting Started](Getting-Started) — add a server, every settings field explained
-2. [Connecting & Reconnecting](Connecting-and-Reconnecting) — status dots, auto-reconnect, on-connect commands
+2. [Settings Explained](Settings-Explained) — every field and switch, tab by tab
+3. [Connecting & Reconnecting](Connecting-and-Reconnecting) — status dots, auto-reconnect, on-connect commands
 3. [The Sidebar](The-Sidebar) — badges, ordering, right-click menus, Dock icon
 4. [Channels](Channels) — joining, topics, modes in plain words, roles
 5. [Talking](Talking) — messages, actions, colors, search, link previews
