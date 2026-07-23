@@ -13,6 +13,6 @@
 
 - **⌘F** searches inside the current channel — matching lines only.
 - At the bottom, the view **follows new messages** by itself. Scroll up and it stops; scroll back down (or hit **Jump to latest**) and it follows again.
-- **Each conversation remembers its own place** — switch away and back, and you are where you left it.
+- **Switching conversations always lands you at the latest messages.**
 - If you scrolled up, a **Jump to latest** pill appears bottom-right.
 - A **NEW MESSAGES** line marks where you left off.
