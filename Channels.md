@@ -30,3 +30,9 @@ The line under the toolbar is the channel's topic. **Double-click it** to open C
 ## Leaving
 
 Right-click the channel → **Leave Channel**, or type `/part` while in it.
+
+## Cycling (leave and come straight back)
+
+Right-click the channel → **Cycle Channel**, or type `/cycle` (also `/hop` or `/rejoin`). Relay leaves and immediately re-joins, keeping the window and everything already said in it. Useful to shake off a ban that was just lifted, to refresh a stale member list, or to retake ops in a channel that emptied out.
+
+You can also re-join a channel whose window is still open just by typing `/join #channel` again — handy after a kick. Add the key if the channel has one: `/join #channel secretkey`.
